@@ -110,4 +110,6 @@ Data and credit. We thank the NASA Kepler mission and the Mikulski Archive for S
 
 Related work. [Hartman & Bakos (2016), VARTOOLS](https://arxiv.org/abs/1605.06811) and [Higgins & Bell (2023), TESS localisation](https://doi.org/10.3847/1538-3881/acb20c) provide context. Neither is used as a correction comparator in this panel.
 
-Availability. The separate reviewer package includes the case-level results, an offline audit and acquisition instructions. Analysis used Python 3.15.3, NumPy 2.5.5, SciPy 1.18.1 and Astropy 8.0.3. AI tools assisted with software, analysis and drafting. Testing was internal. This is a draft for independent scrutiny.
+Software. Lyons, M. (2026). Variable Neighbour Review (Version 4.5-rc.2) [Computer software]. Zenodo. [10.5281/zenodo.25777509](https://doi.org/10.5281/zenodo.25777509). The archive preserves the MIT-licensed release, including code, tests and synthetic examples. The case tables, offline audit and acquisition instructions are in a separate review package.
+
+Analysis used Python 3.15.3, NumPy 2.5.5, SciPy 1.18.1 and Astropy 8.0.3. AI tools assisted with software, analysis and drafting. Testing was internal.

@@ -6,6 +6,8 @@ authors:
   - family-names: "Lyons"
     given-names: "Mark"
 version: "4.5-rc.2"
+date-released: 2026-12-30
+doi: "10.5281/zenodo.25777509"
 license: MIT
 keywords:
   - photometry

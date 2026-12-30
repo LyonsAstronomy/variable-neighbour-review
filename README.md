@@ -1,5 +1,7 @@
 # Variable Neighbour Review
 
+[![Software DOI 10.5281/zenodo.25777509](docs/doi.svg)](https://doi.org/10.5281/zenodo.25777509)
+
 **Which star produced the eclipse?** If light from two stars falls inside the same measurement aperture, an eclipse in one star can appear in the other star’s light curve. This free Windows application helps astronomers find those pairs, inspect the measurements and decide when to leave the light curve alone.
 
 [Project website](https://lyonsastronomy.github.io/variable-neighbour-review/) · [Download the Windows package](https://lyonsastronomy.github.io/variable-neighbour-review/VariableNeighbourReview-4.5-RC2-Public.zip) · [Guide](app/Guide.txt) · [Scientific review draft](docs/Methods.pdf) · [Checksums](docs/SHA256.txt)
@@ -50,6 +52,14 @@ These are selected, simulated mixtures of measured light curves. They do not mea
 - [How to test and contribute](CONTRIBUTING.md) · [Release notes](docs/Release-notes.md)
 - [Lyons Astronomy project site](https://lyonsastronomy.github.io/variable-neighbour-review/) · [Paper in Markdown](docs/Methods.md)
 - [MIT software licence](LICENSE.txt) · [Component and survey credits](THIRD_PARTY.md) · [Citation](CITATION.cff)
+
+## Cite the software
+
+Lyons, M. (2026). *Variable Neighbour Review* (Version 4.5-rc.2) [Computer software]. Zenodo. [10.5281/zenodo.25777509](https://doi.org/10.5281/zenodo.25777509)
+
+[Download BibTeX](docs/VariableNeighbourReview-RC2.bib) · [Zenodo archive](https://zenodo.org/records/25777509) · [All versions](https://doi.org/10.5281/zenodo.25777508)
+
+Use the version DOI above for analyses with RC2. Cite the survey data separately. The methodology paper is a review draft.
 
 ## About Lyons Astronomy
 
