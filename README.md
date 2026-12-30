@@ -2,7 +2,7 @@
 
 **Which star produced the eclipse?** If light from two stars falls inside the same measurement aperture, an eclipse in one star can appear in the other star’s light curve. This free Windows application helps astronomers find those pairs, inspect the measurements and decide when to leave the light curve alone.
 
-[Download the Windows package](docs/VariableNeighbourReview-4.5-RC2-Public.zip) · [Guide](app/Guide.txt) · [Scientific review draft](docs/Methods.pdf) · [Checksums](docs/SHA256.txt)
+[Project website](https://lyonsastronomy.github.io/variable-neighbour-review/) · [Download the Windows package](https://lyonsastronomy.github.io/variable-neighbour-review/VariableNeighbourReview-4.5-RC2-Public.zip) · [Guide](app/Guide.txt) · [Scientific review draft](docs/Methods.pdf) · [Checksums](docs/SHA256.txt)
 
 **4.5 RC2 · Supervised research preview · Windows x64 · MIT licence**
 
@@ -48,7 +48,11 @@ These are selected, simulated mixtures of measured light curves. They do not mea
 
 - [Software source and Windows instructions](app/README.md) · [Original source ZIP](docs/VariableNeighbourReview-4.5-RC2.zip)
 - [How to test and contribute](CONTRIBUTING.md) · [Release notes](docs/Release-notes.md)
-- [Project site](docs/index.html) · [Paper in Markdown](docs/Methods.md)
+- [Lyons Astronomy project site](https://lyonsastronomy.github.io/variable-neighbour-review/) · [Paper in Markdown](docs/Methods.md)
 - [MIT software licence](LICENSE.txt) · [Component and survey credits](THIRD_PARTY.md) · [Citation](CITATION.cff)
 
-Mark Lyons, Ireland. AI-assisted development and analysis. The draft paper is supplied for review and citation. The MIT grant covers the original software and its documentation. External components and survey observations retain their own terms. No survey observations are bundled.
+## About Lyons Astronomy
+
+Mark Lyons is an independent researcher and amateur astronomer based in Ireland. He studies eclipsing binary stars, particularly how light from nearby stars can change the apparent depth and timing of an eclipse. He developed Variable Neighbour Review to help observers work through large catalogues and recognise when a correction could erase genuine variability.
+
+Lyons Astronomy is Mark’s independent project. Development and analysis were AI-assisted. The draft paper is supplied for review and citation. The MIT grant covers the original software and its documentation. External components and survey observations retain their own terms. No survey observations are bundled.
