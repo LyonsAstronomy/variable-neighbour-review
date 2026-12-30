@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Variable Neighbour Review · Check crowded-field photometry</title>
+<meta name="description" content="Free Windows software for astronomers. Screen light curves for shared variability, inspect eclipses and keep original measurements.">
+<link rel="stylesheet" href="style.css"></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header><nav class="wrap"><a class="brand" href="#main"><svg width="41" height="38" viewBox="0 0 42 38" aria-hidden="true"><rect width="42" height="38" rx="8" fill="#075953"/><path d="M4 13h8q3 0 4 9t4 9q3 0 4-9t4-9h10" stroke="#88e8d0" stroke-width="2.3" fill="none"/><circle cx="20" cy="9" r="3" fill="#ffbe72"/></svg>Variable Neighbour Review</a>
+<div class="links"><a href="#workflow">How it works</a><a href="#evidence">Results</a><a href="#start">Download</a></div></nav></header>
+<main id="main">
+<div class="wrap hero">
+<section class="intro"><div class="eyebrow">4.5 RC2 &nbsp; / &nbsp; Free research preview</div>
+<h1>Which star <br>is eclipsing?</h1>
+<p>When nearby stars share an aperture, an eclipse on one can appear in both light curves. Screen a catalogue for these matches and inspect the evidence before changing any measurements.</p>
+<div class="buttons"><a class="primary" href="#start">Get the Windows app <span>↓</span></a><a href="Start.html">Quick start ↗</a></div>
+<p class="small">Windows x64 &nbsp; · &nbsp; MIT licence &nbsp; · &nbsp; Local analysis</p>
+<p class="caution"><strong>A match cannot tell you who owns the signal.</strong> If both stars could contribute, save the assessment and keep the original curve.</p>
+</section>
+<section class="demo" aria-label="Interactive synthetic example">
+<div class="kicker">Practice data <span>Three simulations</span></div>
+<h2>Would you remove this dip?</h2>
+<fieldset><legend>Compare three simulated cases</legend>
+<input class="toggle" type="radio" name="sample" id="a" checked><label for="a">A · Match</label>
+<input class="toggle" type="radio" name="sample" id="b"><label for="b">B · Shared</label>
+<input class="toggle" type="radio" name="sample" id="c"><label for="c">C · Clear</label>
+<div class="key"><span>● &nbsp;Target</span><span>━ &nbsp;Separate target reference</span></div>
+<div class="chart a"><img src="curve-A.svg" width="540" height="270" alt="The target dips twice each cycle while the reference stays flat."><p><b>Review candidate.</b> Only the target shows the dips. A reference can miss genuine changes. Look for an independent observation that locates the variable light.</p></div>
+<div class="chart b"><img src="curve-B.svg" width="540" height="270" alt="Both light curves show dips at the same phases."><p><b>Hold for review.</b> The separate target measurement shows the same dips. Subtraction could erase a real eclipse. Keep the measurements.</p></div>
+<div class="chart c"><img src="curve-C.svg" width="540" height="270" alt="Neither target measurement shows convincing dips at the neighbour period."><p><b>Keep original.</b> The neighbouring star varies, but these target measurements show little evidence of its eclipses. A weak signal could still escape detection.</p></div>
+</fieldset><details><summary>How to read this graph</summary><p>We group observations by their position in the neighbour’s cycle, outside the target’s expected eclipses. Each mark or line value is a median in one of 72 bins. Zero is the median brightness of each series. These plots use the bundled simulations, not a live analysis of your files.</p></details>
+</section></div>
+<div class="band"><section class="wrap block" id="workflow"><div class="eyebrow">Observer workflow</div><h2>Start with a catalogue. Decide one pair at a time.</h2>
+<div class="steps"><article><em>01</em><h3>Bring your light curves</h3><p>Supply separate target and neighbour measurements, orbital periods and eclipse times. Use a catalogue CSV or import a folder in a supported format.</p></article>
+<article><em>02</em><h3>Review suspected matches</h3><p>Search by star ID. Inspect both directions, compare neighbours and check timing warnings, eclipse depth and the suggested change. A weak flag is for inspection only.</p></article>
+<article><em>03</em><h3>Preserve the observations</h3><p>Save an assessment even if a correction is blocked. A provisional copy needs individual review, written notes and independent evidence. Batch mode never approves corrections.</p></article></div>
+<details><summary>Which files can I use?</summary><p>Examples include OGLE-style time, magnitude and uncertainty columns, supported ATLAS and ZTF text formats, and TESS light-curve CSVs. Local Kepler and TESS pixel files can provide additional evidence. For an eclipsing-binary catalogue the automatic pair search covers 0.6 to 10 arcseconds. Check filters, units, timing and source identities yourself. <a href="Guide.txt">Input rules and file headers</a></p></details>
+<details><summary>When should I stop at an assessment?</summary><p>Stop if you cannot separate the sources, the eclipse time has shifted, coverage is poor, the reference might miss a genuine variation or the two stars might share a signal. A smaller scatter can accompany a damaged eclipse. The app cannot verify your evidence or recover constant dilution. Never apply successive passes to a provisional curve.</p></details>
+</section></div>
+<section class="wrap block" id="evidence"><div class="eyebrow">What we measured</div><h2>Where it helped, and where it failed</h2>
+<p class="measure">We added measured Kepler variations to other light curves. Of 50 constructed pairs, 29 had the required coverage and distinguishable orbital harmonics. Each test below used the same 29 pairs.</p>
+<div class="results">
+<article><strong>10 <span>/ 29</span></strong><h3>Useful previews</h3><p>At 1.5% added RMS variability, both 4.4 and 4.5 reduced error by at least a quarter in ten pairs. This measures a varying signal, not the share of total starlight.</p></article>
+<article><strong>11 → 0</strong><h3>Major losses in one mixed test</h3><p>With a genuine component offset by 0.01 cycle and missing from the reference, major losses fell from eleven in 4.4 to zero in 4.5. Other mixtures still caused harm.</p></article>
+<article><strong>11 <span>/ 29</span></strong><h3>Harmful proposals</h3><p>When an exact match was genuine and absent from the reference, both versions offered eleven wrong previews. No decision rule based on these inputs alone could tell the difference.</p></article></div>
+<p class="small">A major loss means a net deficit above half the added genuine amplitude. These are software proposals before human review. They do not measure results for a typical survey or observer.</p><a href="Methods.pdf">Read the scientific review draft (PDF) ↗</a></section>
+<section class="wrap start" id="start"><div><div class="eyebrow">Free download &nbsp; / &nbsp; Windows x64</div><h2>Try three examples first</h2>
+<p>Extract the full ZIP and open <b>START-HERE.html</b>. After setup, select <b>Try example</b> and <b>Run catalogue</b>. Choose a new CSV for the results.</p>
+<p>Setup is unsigned. Follow your organisation’s software policy. The installer needs internet access to download Python and pinned dependencies. Local analysis works offline. Optional survey downloads require a connection.</p></div>
+<div class="download"><a class="primary" download href="VariableNeighbourReview-4.5-RC2-Public.zip">Windows package · ZIP ↓</a><a download href="VariableNeighbourReview-4.5-RC2.zip">Source code · ZIP</a><a href="SHA256.txt">SHA-256 checksums</a><a href="Release-notes.md">Release notes</a><a href="Testing.html">How to test the app</a></div></section>
+</main><footer><div class="wrap"><span>Mark Lyons · Ireland &nbsp; / &nbsp; AI-assisted development</span><div><a href="LICENSE.txt">MIT licence</a> &nbsp; <a href="THIRD_PARTY.md">Credits</a> &nbsp; <a href="Guide.txt">Guide</a></div></div></footer></body></html>

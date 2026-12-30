@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this software and acknowledge your survey data separately."
+title: "Variable Neighbour Review"
+type: software
+authors:
+  - family-names: "Lyons"
+    given-names: "Mark"
+version: "4.5-rc.2"
+license: MIT
+keywords:
+  - photometry
+  - eclipsing binaries
+  - crowded fields
+  - variable stars

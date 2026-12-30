@@ -1,0 +1,3 @@
+f1718ac4eff641bf85e4edeaaaaa097ffe5c4be83d18febbdad7898064b85f54  VariableNeighbourReview-4.5-RC2-Public.zip
+08093643d2b474ad4492639d905d93fccc05ef818b5d83d885291be38bbc08a9  VariableNeighbourReview-4.5-RC2.zip
+e66d84b3093c766c0202e9d88b186e3f748ac01c2f5e84e95fabb1f46675fe1a  Methods.pdf

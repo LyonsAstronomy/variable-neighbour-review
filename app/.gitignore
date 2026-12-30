@@ -1,0 +1,13 @@
+*
+!/.gitignore
+!/*.py
+!/requirements.txt
+!/LICENSE.txt
+!/Guide.txt
+!/README.md
+!/THIRD_PARTY.md
+!/Tutorial.html
+!/catalogue.csv
+!/archive-links.csv
+!/Setup.cs
+!/*.cmd

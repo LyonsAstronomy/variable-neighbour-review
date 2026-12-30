@@ -1,0 +1,127 @@
+VARIABLE NEIGHBOUR REVIEW 4.5
+
+Version 4.5 review guide
+------------------------
+Choose Quick start in Campaign review. Try example uses generated data. A good fit, reduced scatter or a missing signal in one reference cannot establish contamination. The approval dialog asks for independent evidence, such as a resolved variable-light measurement with a verified aperture. Cancel if unsure. The software records your answer but cannot verify it. Use Save assessment when attribution is uncertain. Reports can include local paths and your notes. Review before sharing.
+
+Keep one workflow. Start a new catalogue CSV. Version 4.5 keeps the timing checks. With no resolved target reference an EB preview subtracts only half the fitted signal. A measurable lag can also limit removal even when a reference exists. Expect residual leakage. Do not apply a second pass.
+
+For a lower-gain EB candidate supply an independent same-filter resolved target light curve and a defensible lower bound on its response to every relevant signal. Never guess a value or use the blended curve as its own reference. The single-band reference route needs more than 5% test improvement and strong timing agreement. It removes at most 40% of the fitted waveform. Other evidence checks still apply. If the reference could miss a genuine variation or both stars could contribute, save only the assessment. Even a perfect phase match can be genuine. Compare older results separately and never choose a version to unlock export.
+
+Use Run catalogue and select Weak signal in the filter for repeated variations below the normal correction standard. These entries are review only. Check both raw curves and an independent measurement. The early and late scores compare template direction on separate nights. They are not probabilities. Small leakage may remain invisible.
+
+Open the observation to see which safeguard failed and how far the measured value was from its limit. A possible timing offset, offset or drift now blocks correction. Verify the time origin, both minima and observation era before refitting. Do not select an epoch solely to unlock export. Binary previews also require absolute neighbour phase lag plus 1.64 times its estimated error below 0.008 cycles. This is a conservative screening rule. Identical intrinsic and contaminating signals remain indistinguishable by this test.
+
+An assessment can be saved on a hold. A provisional copy still requires individual verification and written approval. Preserve raw files. A clean screen does not prove a clean light curve. Genuine signals can survive the timing checks and then be wrongly subtracted. Do not approve a copy unless you have independently excluded a mixture. Start a new output CSV for 4.5. Keep older results for comparison.
+
+Supervised Windows research tool
+
+GET STARTED
+Open Tutorial.html for the two-survey exercise. Try example opens three synthetic attribution cases. For the historical practice exercise open Early.csv and Late.csv together from Practice. The real OGLE historical table is optional. Close the app and run Get OGLE.cmd once to build it directly from the survey archives. No OGLE catalogue or measurements are supplied. Always cite the relevant OGLE papers.
+
+For OGLE SMC and LMC eclipsing binaries, use the current full ID in the target filename. Short five-digit filenames also require matching catalogue coordinates within 0.6 arcsec. Use HJD or HJD minus 2450000 and the same convention for the epoch. Verify the survey era and time system yourself. Compare timing becomes available for matched targets in the queue and after individual checks. It shows the same original measurements folded with your inputs, historical OGLE-III elements and current OGLE elements. The offline table is a snapshot from the OGLE variable star catalogues.
+
+The comparison uses a ±0.03-cycle core and excludes ±0.13 cycles around both minima for the baseline. It requires five core and ten baseline days. It uses all raw observations, so the LPV correction mask can differ. The app never changes an epoch or applies a correction through this view. A Possible shape warning requires a repeatable shift supported by historical elements. The comparison is read only. A timing alert blocks a provisional copy. For mixed epochs inspect separate catalogues before interpreting depths. Start a new 4.5 screen for existing projects and keep earlier reports.
+
+For a known star, type its exact ID or short OGLE number into Find ID. Keep leading zeros. A single matching pair opens automatically. If there are several, choose a pair. The requested target takes priority within your active filter. When only the opposite direction matches the filter, check the neighbour notice or choose All.
+
+Swap stars (Left arrow with the table focused) reverses the direction in this catalogue. Next observation (Right arrow) cycles through records for the same target and neighbour. Unavailable switches are disabled. The selector still gives access to all observations in a group. Check the displayed direction before marking.
+
+The Timing filter includes two levels of warning. Check means that both time halves suggest misalignment. Possible is a weaker hint from the combined dates of a single curve. A dotted line shows that window on both panels. It does not show two independent detections. Sparse timing lists records that still lack enough information to check alignment. Absence of a warning does not prove that the epoch is correct. Both alerts block correction without moving the eclipse core.
+
+When neighbour coverage is inadequate or harmonics overlap, the queue can still plot the original target alone. No proposed subtraction is available from this view. The individual editor still requires a successful full fit.
+
+1. Open CSV accepts multiple catalogues in one selection. You can also drop several catalogue CSVs together. Use Import folder for raw survey files. Try example opens three simulated attribution cases.
+2. Run catalogue creates a screening CSV. Stop after pair pauses safely. Resume uses the same catalogue selection, your trusted screening CSV and a new filename. Keep the .reviews.jsonl file alongside the report.
+3. Start with Investigate. It includes candidates, leads and fits with at least 5% improvement in test scatter. A large gain can reflect genuine variability. The timing filter also highlights potentially displaced eclipses. Counts overlap. Coverage identifies inadequate observations and Errors highlights input problems.
+4. Choose a pair. Switch observation or direction in the selector above the plots. The table shows the top result and the largest gain in the group. These may come from different observations. The selector identifies the exact result for the plot. A retained curve is split into early and late observations. A candidate shows the original and proposed measurements.
+5. Press S for Seen or F for Follow up while the table has focus. Wait for the preview first. Each mark applies to the selected observation only and moves to the next pair. Partial means some rows are unmarked. Use Unseen to revisit the others. Open pair for review loads the selected direction and requires fresh verification.
+6. Campaign report saves an expandable HTML summary, histories.csv with one row per group and pairs.csv with every directional result. The HTML highlights up to 50 histories. Filters do not remove results from exports. Use the original screening CSV for Resume.
+
+GROUPING AND WARNINGS
+Use consistent star IDs across surveys. Source catalogues group by the unordered pair of IDs. OGLE IDs in the standard import format have generated prefixes and band suffixes removed. If a matching ID differs in position by more than 0.3 arcsecond, check the identification and coordinate epoch or open separately. For explicit pair lists only the same two resolved file paths group together. Distinct filenames alone cannot establish identity. The application does not pool light curves or transfer approval among observations.
+
+The shaded band shows the assumed primary core. Dashed lines indicate faintest phase bins in the chronological halves when the timing check triggers. Check period, primary epoch, time convention and possible changes before interpreting depth. Sparse means insufficient evidence. No flag cannot rule out misalignment. Nothing is rephased automatically.
+
+Start with Open.cmd. For source ZIP users the first launch requires 64-bit Python 3.15 with Tk and internet access to install the pinned packages. Subsequent use is offline.
+
+Try example uses one catalogue and a simulated neighbour. Open catalogues containing more neighbours to use Compare neighbours.
+
+READING THE RESULT
+Start with the decision and the primary eclipse depth. The plus or minus values are approximate one-standard-error sampling uncertainties in percentage points of median flux. For example, 8% plus or minus 0.4 percentage points means a depth near 8%, with a sampling error of 0.4 percentage points. The errors hold the template, correction and flux scale fixed. They exclude uncertain source identity, static dilution, long-term changes and uncertainty in the amount removed. A small error cannot establish that the neighbour caused the signal.
+
+The queue adds raw_se_pp, preview_se_pp and depth_warning. Fewer than five distinct core days or ten outside days leaves the errors blank. For sparse results inspect the light curve before interpreting any change. The two depth estimates use the same observations. Their errors are correlated.
+
+AUTOMATIC SPATIAL REVIEW
+With compatible epochs the app checks whether an empirical detector PSF predicts the target pattern more accurately. It can block correction if the second model finds evidence of target variability. It cannot grant approval. No additional settings or PSF files are needed. The full assessment JSON retains the fitted coefficients and both results.
+Supply all available epochs for this target together on Sky or in one catalogue row. Version 4.5 automatically checks other non-overlapping intervals on the same Kepler channel or TESS camera and CCD. The queue's multi_epoch_count reports how many weak series received assistance. The details panel shows the detector, number of supporting intervals, harmonics and initial result. The JSON assessment lists their start dates in BJD. Previously saved queue results need a new screening CSV.
+
+A weak epoch still needs a measurable target in both halves. Calibrations are never passed along a chain of weak epochs. Missing detector IDs disable borrowing. Check pointing, source identity and aperture coverage at every epoch. A borrowed calibration shares information with the supporting series. Treat the results as correlated. Signals closer than 0.75 pixel remain unresolved. The experimental lower-gain option is off by default.
+
+Version 4.5 reads the FITS optimal aperture. For a different extraction place a UTF-8 CSV alongside each image. For example field.fits.gz uses field.fits.gz.aperture.csv with header x,y,weight and one line per selected pixel. Use zero-based column and row counted from the first array element and positive weights up to one. A custom file overrides the embedded mask. Missing pixels prevent that exposure series from supporting correction. Green outlines show selected pixels.
+
+The target needs measurable variability at a separate period. The program measures a shared shift and profile width in two halves and applies each fit to the other half. Inspect the markers and check that the target really is the source at its period. Aperture RMS estimates the neighbour's variable light relative to median extracted flux. It does not measure constant dilution. Disregard estimates from poor fits.
+
+For image-based leads only, look for lower_gain_available. A lower-gain reference candidate without images uses a separate route and requires no Sky checkbox. Only after independently checking the same extraction, passband, epochs and reference, reopen the individual pair and tick the optional box on Sky. Run checks again. This experimental route requires repeated spatial support, timing and reference checks and a single band without the quality comparison. It allows a 5% gain test with a 1.5% RMS cap. Genuine weak variability was lost in some simulations even with calibrated images. Leave this off for routine work. Batch processing never approves or writes corrected curves.
+
+Use the Pixel maps tab after loading your own suitable target-pixel data. Verify localisation and actual aperture contamination before individual review.
+
+For your own data select the Sky tab and choose one to twelve local Kepler or TESS target-pixel FITS files, gzip files or single-FITS ZIPs. Each needs a TIME, QUALITY, FLUX table, BJDREFI in days and a celestial aperture WCS. Use files below 160 MiB compressed and expanded. Static images and light-curve-only FITS cannot locate variable light. Enter target RA, target Dec, neighbour RA and neighbour Dec in decimal degrees in the WCS frame at the image epoch. Verify source identity and proper motion independently.
+
+In a star catalogue place cutouts in pixels/ID/ beside the source CSV. Replace ID with the exact target ID. Alternatively add an image column. Multiple filenames are separated by | with paths relative to the CSV or absolute. The star catalogue supplies positions automatically. For explicit pair catalogues use image and positions columns as in catalogue.csv. The queue checks all specified series. The spatial result appears separately in the report. With no images selected the previous checks remain in force. No search of unrelated folders or online archives is performed.
+
+Repeated means two non-overlapping intervals independently favour the neighbour in both halves. This is required for a provisional image-assisted correction and cannot override other safeguards. Single identifies support without independent repetition. A target-like or mixed result takes precedence over supporting files and blocks approval. Unresolved pairs, weak signals and conflicting evidence cannot be corrected using these images. A Spatial lead is for investigation only. It can flag a timing disagreement for follow-up and never enables provisional export. Do not clear an adverse image check to approve a pair.
+
+A separate variable neighbour may be visible even when its light never entered the original aperture. Verify aperture overlap and the source of each signal before any correction. Static dilution, different filters, detector motion, low resolution and changes across years can break the comparison. The app does not infer a light-curve correction amplitude from pixels. The ZIP includes image hashes, pixel diagnostics and one map per file. Recheck if the images change.
+
+FOLDER IMPORT
+Choose Catalogue queue > Import folder. Select a folder of light curves, then the parent directory for a new timestamped import. Keep imports outside the data tree so subsequent scans skip old results. Subfolders are included. Text extensions are .dat .txt .tsv and .csv. Use a separate input folder for each survey, passband and time convention wherever possible.
+
+The import produces inventory.csv with input filenames, SHA256 hashes, identified sources, bands, time headings, row counts, skips and holds. Review it before fitting. The .dat copies contain numerical times, magnitudes and uncertainties. The importer keeps original time values. Check each survey's time offsets, reference epoch, units, calibration and source identity. It does not derive periods or coordinates from the measurements.
+
+A source folder may include stars.csv with columns id,ra_deg,dec_deg,period,epoch,phase. Match the ID to the source ID in a multi-object file or to the filename without extension for a single unnamed curve. Complete matches create ready_*.csv lists per recognised format, filter and time header. Check those lists before using Open CSV. Otherwise complete the new stars.csv, keep one curve per physical source per band and remove rows without sufficient metadata. Imported rows have unique generated IDs. The importer does not automatically assign references. For existing numeric files with a completed catalogue use Open CSV directly.
+
+RECOGNISED TEXT FORMATS
+* OGLE-style three numerical columns, or seven with image diagnostics. A generic numeric file does not establish survey, time system or band.
+* Magnitude CSV or whitespace with time, day, HJD, JD, BJD, BTJD or MJD and mag or magnitude plus a recognised error column such as magerr, error or err.
+* EROS II/390 VizieR epoch TSV with HJD, Rmag, e_Rmag, Bmag and e_Bmag. Split by EROS ID and band. Retains magnitudes between 10 and 22 with positive error below 0.15.
+* Gaia transit CSV with g_transit_time, g_transit_mag, g_transit_flux and g_transit_flux_error. G only. Flagged measurements are skipped.
+* ZTF text light curves with mag, magerr and filtercode or fid. Nonzero catflags are skipped. Difference-only magpsf is withheld.
+* ATLAS forced-photometry text with MJD, uJy, duJy, F and err. TESS CSV with time, PDCSAP_FLUX and PDCSAP_FLUX_ERR or SAP equivalents. Nonzero quality or err flags are skipped. A nonpositive flux holds the series. Local differential flux_e_s exports are withheld. Positive flux alone cannot establish a total flux zero point. Use only independently calibrated total flux. Positive measurements are converted to instrumental magnitudes with propagated errors. No FITS or image reduction.
+
+The single-file picker also recognises these formats but requires one source and band per file. Use folder import for mixed files. Check the recognised inputs on the evidence tab.
+
+CATALOGUES
+For eclipsing binaries use a UTF-8 CSV with these headers
+id,ra_deg,dec_deg,period,epoch,phase,file,reference,minimum
+A,12.001,-73.55,1.42,10000.31,0.5,A.dat,A_ref.dat,0.5
+B,12.005,-73.55,2.38,10001.22,0.47,B.dat,,
+
+Use decimal degrees, periods in days, primary epochs in the same units as the files, secondary phase in cycles. Blank file uses ID.dat. The queue checks both directions from 0.6 to 10 arcsec. A row reads target → neighbour. Stars outside this range are omitted.
+
+For an explicit list copy the headers from catalogue.csv. The first nine fields are required. Lowercase p and uppercase P are different. p, ep and phase describe the target. kind is EB, RR, Cepheid or LPV. P, epoch and second describe the neighbour. sep is arcseconds. The two optional blue files are blue and other. Use quality 1 only when the target has seven columns in order of time, magnitude, error, seeing, numeric image quality, detector x, detector y. Preserve leading zeros in IDs and paths. Paths may be absolute or relative to the CSV.
+
+Run catalogue writes a new report incrementally. Filter, search, or double-click to reopen a pair. To resume, open the same catalogue, select Resume, select the prior trusted unedited report from this build and choose a new output name. Changed rows are rechecked. Screens cannot approve a correction.
+
+MULTIPLE NEIGHBOURS
+Select a screened row and choose Compare neighbours. This uses all listed periodic neighbours sharing the target file, including filtered-out rows. Requires compatible orbits, distinct sources, 2 to 40 neighbours and adequate coverage. Review the held-out combined RMS gain, the contribution of each template when the others are refitted, and the fitted amplitude. Added gain is measured in percentage points of baseline RMS. Small or negative added gain weakens attribution. Highly dependent fits are withheld. Save comparison writes a new diagnostics CSV. This comparison omits blue, reference, quality and reverse checks. It is not approval for joint subtraction. Do not combine independent corrections. Withhold an individual copy when other sources could explain the signal.
+
+INDIVIDUAL REVIEW
+Use at least 70 valid rows per curve with positive errors. Verify unrelated sources, periods, filters and time conventions. For optional blue checks both stars must be eclipsing binaries with secondary phase 0.5 and 150 good measurements per band. After any edit check all inputs again.
+
+A resolved reference measures the target independently. Enter a defensible minimum fraction of genuine signal retained in the reference, between 0.10 and 1.00. Use 0.50 only when it retains at least half the amplitude at consistent phase. At least 150 observations, 50 nights and four cycles of both periods are required. An absent, changing or incompatible reference cannot protect intrinsic variability. Withhold approval if unsure. Leave both optional fields empty for the standard screen. Never clear a failed reference just to pass a check.
+
+Run checks. Inspect the preview, original and revised primary depths, reference reserve, time coverage and evidence. The standard gain uses earlier training dates and later evaluation dates, before any reference limit. A standard trial requires over 15% reduction and additional checks. Review candidate still requires individual judgement. Keep original or Hold for review blocks approval. Save assessment records a ZIP with paths, hashes, checks and chart. Approve provisional copy additionally requires notes and confirmation. It writes provisional.csv within a new ZIP and never replaces an input. Formal errors exclude model uncertainty. Variability correction cannot restore static dilution.
+
+AUTOMATIC REFERENCE CHECK
+With a reference file and a justified minimum response, Run checks automatically compares the time span, the shape of the target variation, its amplitude in two halves of the reference and the phase of the neighbour waveform in the target. Open Checks and evidence to inspect these values. The queue and CSV show the grade. A blank grade means no completed reference check.
+
+Consistent means the measured shape, response, overlap and timing pass the tighter check. Borderline means the timing estimate passes but its uncertainty extends beyond the tighter margin. Both still require manual source evidence. Hold means at least one check failed. It blocks provisional export and retains the original curve. If an analysis cannot be fitted, inspect the input error. A stable main eclipse cannot establish that the reference reproduces every other mode. When a real target signal absent from the reference has the same waveform and phase as leakage, this check cannot distinguish them. Withhold approval without independent support.
+
+Research lead is an optional follow-up candidate detected automatically for a single-band reference pair without image-quality comparison. The normal fit declined. A 5% evaluation gain and conservative reference reserve justify another look, never an approved subtraction. Use the Research lead filter to find these rows. Inspect independent images and contemporaneous target photometry. The preview retains the original data. Only an assessment can be saved.
+
+REMOVAL
+Keep your files and reports. The setup edition uses %LOCALAPPDATA%\Variable Neighbour Review 4.5 RC2 and a desktop shortcut. The portable edition runs in its extracted folder. Remove the folder and shortcut only after saving any data and reports elsewhere.
+
+
+

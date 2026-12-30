@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.dat
+*.fits*
+*.log
+.DS_Store
+Thumbs.db
+.env
+.mpl/
+.pytest_cache/
+.vscode/
+Practice/
+LocalOGLE/
