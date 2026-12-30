@@ -8,6 +8,12 @@
 
 **4.5 RC2 · Supervised research preview · Windows x64 · MIT licence**
 
+## Could a neighbour be causing the eclipse?
+
+[Try five simulated cases in your browser](https://lyonsastronomy.github.io/variable-neighbour-review/challenge.html) · [Five signs of contamination](https://lyonsastronomy.github.io/variable-neighbour-review/five-signs.html) · [Two stars with the same period](https://lyonsastronomy.github.io/variable-neighbour-review/same-period.html) · [When a cleaner curve misleads](https://lyonsastronomy.github.io/variable-neighbour-review/cleaner-curve.html)
+
+[Ask a question, leave a comment or report a problem](https://lyonsastronomy.github.io/variable-neighbour-review/contact.html). GitHub Issues are public. Please leave out private measurements and identifying details.
+
 ## Is this for me?
 
 |If you need to…|What you can do|

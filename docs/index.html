@@ -1,18 +1,25 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Variable Neighbour Review · Lyons Astronomy</title>
-<meta name="description" content="Free Windows software for astronomers. Screen light curves for shared variability, inspect eclipses and keep original measurements.">
-<link rel="stylesheet" href="style.css"></head><body>
+<title>Light curve contamination in eclipsing binaries | Variable Neighbour Review</title>
+<meta name="description" content="Check whether a nearby star could explain an eclipse. Try five simulations in your browser or screen light curves with the free Windows research preview.">
+<link rel="canonical" href="https://lyonsastronomy.github.io/variable-neighbour-review/">
+<meta property="og:url" content="https://lyonsastronomy.github.io/variable-neighbour-review/">
+<meta property="og:title" content="Light curve contamination in eclipsing binaries | Variable Neighbour Review">
+<meta property="og:description" content="Check whether a nearby star could explain an eclipse. Try five simulations in your browser or screen light curves with the free Windows research preview.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lyons Astronomy">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Variable Neighbour Review", "url": "https://lyonsastronomy.github.io/variable-neighbour-review/", "description": "Check whether a nearby star could explain an eclipse. Try five simulations in your browser or screen light curves with the free Windows research preview.", "inLanguage": "en", "author": {"@type": "Person", "name": "Mark Lyons", "url": "https://orcid.org/0009-0006-2009-8633"}, "operatingSystem": "Windows x64", "softwareVersion": "4.5 RC2", "applicationCategory": "ScientificApplication", "license": "https://lyonsastronomy.github.io/variable-neighbour-review/LICENSE.txt", "identifier": "https://doi.org/10.5281/zenodo.25777509", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
+<meta name="google-site-verification" content="uywho73VDli9Vp7Zk0mWsuM72qmUpDJZ79RwPs1qhIs">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="learn.css"></head><body>
 <a class="skip" href="#main">Skip to content</a>
 <header><nav class="wrap"><a class="brand" href="#main"><svg width="41" height="38" viewBox="0 0 42 38" aria-hidden="true"><rect width="42" height="38" rx="8" fill="#075953"/><path d="M4 13h8q3 0 4 9t4 9q3 0 4-9t4-9h10" stroke="#88e8d0" stroke-width="2.3" fill="none"/><circle cx="20" cy="9" r="3" fill="#ffbe72"/></svg>Variable Neighbour Review</a>
-<div class="links"><a href="#workflow">Workflow</a><a href="#evidence">Results</a><a href="#cite">Cite</a><a href="#about">About</a><a href="#start">Download</a></div></nav></header>
-<main id="main">
+<div class="links"><a href="challenge.html">Challenge</a><a href="#learn">Guides</a><a href="#evidence">Results</a><a href="contact.html">Contact</a><a href="#start">Download</a></div></nav></header><main id="main">
 <div class="wrap hero">
 <section class="intro"><div class="eyebrow">4.5 RC2 &nbsp; / &nbsp; Free research preview</div>
 <h1>Which star <br>is eclipsing?</h1>
-<p>When nearby stars share an aperture, an eclipse on one can appear in both light curves. Screen a catalogue for these matches and inspect the evidence before changing any measurements.</p>
-<div class="buttons"><a class="primary" href="#start">Get the Windows app <span>↓</span></a><a href="Start.html">Quick start ↗</a></div>
-<p class="small">Windows x64 &nbsp; · &nbsp; MIT licence &nbsp; · &nbsp; Local analysis</p>
+<p>Light from a nearby eclipsing binary can leave the same dip in two light curves. Screen a catalogue for these matches and inspect the evidence before changing any measurements.</p>
+<div class="buttons"><a class="primary" href="challenge.html">Try the five-case challenge →</a><a href="#start">Windows app ↓</a></div>
+<p class="small">Play in your browser · No download or account needed</p>
 <p class="caution"><strong>A match cannot tell you who owns the signal.</strong> If both stars could contribute, save the assessment and keep the original curve.</p>
 </section>
 <section class="demo" aria-label="Interactive synthetic example">
@@ -28,6 +35,7 @@
 <div class="chart c"><img src="curve-C.svg" width="540" height="270" alt="Neither target measurement shows convincing dips at the neighbour period."><p><b>Keep original.</b> The neighbouring star varies, but these target measurements show little evidence of its eclipses. A weak signal could still escape detection.</p></div>
 </fieldset><details><summary>How to read this graph</summary><p>We group observations by their position in the neighbour’s cycle, outside the target’s expected eclipses. Each mark or line value is a median in one of 72 bins. Zero is the median brightness of each series. These plots use the bundled simulations, not a live analysis of your files.</p></details>
 </section></div>
+<section class="wrap block" id="learn"><div class="eyebrow">Observer guides</div><h2>Could a nearby star explain the dip?</h2><div class="steps"><article><em>01</em><h3><a href="five-signs.html">Five signs of contamination in a light curve</a></h3><p>Check eclipse depth, seeing, aperture size, timing and TESS sector changes for signs of nearby variable stars.</p></article><article><em>02</em><h3><a href="same-period.html">Why do two nearby stars show the same period?</a></h3><p>Learn how a single binary can produce two apparent eclipsing stars. Work through a 3% dip and check for blending before identifying a new variable.</p></article><article><em>03</em><h3><a href="cleaner-curve.html">When a cleaner light curve hides a real eclipse</a></h3><p>See how subtracting a nearby variable can erase a genuine eclipse, and what to check before accepting a light curve correction.</p></article></div><a href="contact.html">Ask a question or leave feedback →</a></section>
 <div class="band"><section class="wrap block" id="workflow"><div class="eyebrow">Observer workflow</div><h2>Start with a catalogue. Decide one pair at a time.</h2>
 <div class="steps"><article><em>01</em><h3>Bring your light curves</h3><p>Supply separate target and neighbour measurements, orbital periods and eclipse times. Use a catalogue CSV or import a folder in a supported format.</p></article>
 <article><em>02</em><h3>Review suspected matches</h3><p>Search by star ID. Inspect both directions, compare neighbours and check timing warnings, eclipse depth and the suggested change. A weak flag is for inspection only.</p></article>
@@ -45,7 +53,7 @@
 <section class="wrap start" id="start"><div><div class="eyebrow">Free download &nbsp; / &nbsp; Windows x64</div><h2>Try three examples first</h2>
 <p>Extract the full ZIP and open <b>START-HERE.html</b>. After setup, select <b>Try example</b> and <b>Run catalogue</b>. Choose a new CSV for the results.</p>
 <p>Setup is unsigned. Follow your organisation’s software policy. The installer needs internet access to download Python and pinned dependencies. Local analysis works offline. Optional survey downloads require a connection.</p></div>
-<div class="download"><a class="primary" download href="VariableNeighbourReview-4.5-RC2-Public.zip">Windows package · ZIP ↓</a><a download href="VariableNeighbourReview-4.5-RC2.zip">Source code · ZIP</a><a href="SHA256.txt">SHA-256 checksums</a><a href="Release-notes.md">Release notes</a><a href="Testing.html">How to test the app</a></div></section>
+<div class="download"><a class="primary" download href="VariableNeighbourReview-4.5-RC2-Public.zip">Windows package · ZIP ↓</a><a download href="VariableNeighbourReview-4.5-RC2.zip">Source code · ZIP</a><a href="SHA256.txt">SHA-256 checksums</a><a href="Release-notes.md">Release notes</a><a href="Start.html">Quick start</a><a href="Testing.html">How to test the app</a></div></section>
 <section class="wrap" id="cite" aria-labelledby="cite-title" style="border-top:1px solid var(--rule);padding:36px 0 44px">
 <div class="buttons"><h2 id="cite-title" style="font-size:1.55rem">Cite the software</h2><a href="https://doi.org/10.5281/zenodo.25777509"><img src="doi.svg" width="237" height="26" style="display:block;max-width:100%;height:auto" alt="DOI 10.5281/zenodo.25777509"/></a></div>
 <p class="measure" style="margin:14px 0">Lyons, M. (2026). <i>Variable Neighbour Review</i> (Version 4.5-rc.2) [Computer software]. Zenodo. <a style="overflow-wrap:anywhere" href="https://doi.org/10.5281/zenodo.25777509">https://doi.org/10.5281/zenodo.25777509</a></p>
@@ -54,5 +62,5 @@
 <div class="band"><section class="wrap block" id="about"><div class="eyebrow">Lyons Astronomy &nbsp; / &nbsp; Ireland</div><h2>About Mark Lyons</h2>
 <p style="margin:0 0 1em"><a href="https://orcid.org/0009-0006-2009-8633" rel="author">ORCID iD 0009-0006-2009-8633</a></p>
 <p class="measure">Mark Lyons is an independent researcher and amateur astronomer based in Ireland. He studies eclipsing binary stars, particularly how light from nearby stars can change the apparent depth and timing of an eclipse. He developed Variable Neighbour Review to help observers work through large catalogues and recognise when a correction could erase genuine variability.</p><p class="measure" style="margin-top:1em">Lyons Astronomy is Mark’s independent project. The software is free to use and the source is available under the MIT licence.</p>
-<div class="buttons"><a href="https://github.com/LyonsAstronomy/variable-neighbour-review">Source on GitHub ↗</a><a href="Testing.html">Help test the software</a></div>
-</section></div></main><footer><div class="wrap"><span>Mark Lyons · Ireland &nbsp; / &nbsp; AI-assisted development</span><div><a href="LICENSE.txt">MIT licence</a> &nbsp; <a href="THIRD_PARTY.md">Credits</a> &nbsp; <a href="Guide.txt">Guide</a></div></div></footer></body></html>
+<div class="buttons"><a href="https://github.com/LyonsAstronomy/variable-neighbour-review">Source on GitHub ↗</a><a href="contact.html">Contact Mark on GitHub ↗</a></div>
+</section></div></main><footer><div class="wrap"><span>Mark Lyons · Ireland &nbsp; / &nbsp; AI-assisted development</span><div><a href="contact.html">Questions &amp; feedback</a> &nbsp; <a href="LICENSE.txt">MIT licence</a> &nbsp; <a href="THIRD_PARTY.md">Credits</a> &nbsp; <a href="Guide.txt">Guide</a></div></div></footer></body></html>
