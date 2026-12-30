@@ -63,6 +63,8 @@ Use the version DOI above for analyses with RC2. Cite the survey data separately
 
 ## About Lyons Astronomy
 
+**Mark Lyons** · [ORCID iD 0009-0006-2009-8633](https://orcid.org/0009-0006-2009-8633)
+
 Mark Lyons is an independent researcher and amateur astronomer based in Ireland. He studies eclipsing binary stars, particularly how light from nearby stars can change the apparent depth and timing of an eclipse. He developed Variable Neighbour Review to help observers work through large catalogues and recognise when a correction could erase genuine variability.
 
 Lyons Astronomy is Mark’s independent project. Development and analysis were AI-assisted. The draft paper is supplied for review and citation. The MIT grant covers the original software and its documentation. External components and survey observations retain their own terms. No survey observations are bundled.

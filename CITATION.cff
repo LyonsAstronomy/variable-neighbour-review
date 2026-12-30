@@ -5,6 +5,7 @@ type: software
 authors:
   - family-names: "Lyons"
     given-names: "Mark"
+    orcid: "https://orcid.org/0009-0006-2009-8633"
 version: "4.5-rc.2"
 date-released: 2026-12-30
 doi: "10.5281/zenodo.25777509"

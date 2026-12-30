@@ -1,6 +1,6 @@
 # Protecting eclipses in crowded fields
 
-Mark Lyons · Independent researcher, Ireland · Variable Neighbour Review 4.5 RC2 · Scientific review draft
+Mark Lyons · [ORCID iD 0009-0006-2009-8633](https://orcid.org/0009-0006-2009-8633) · Independent researcher, Ireland · Variable Neighbour Review 4.5 RC2 · Scientific review draft
 
 A neighbouring binary can imprint its eclipses on a target light curve. We ask when partial subtraction preserves intrinsic variability. Among 29 evaluable Kepler pairs, Versions 4.4 and 4.5 of Variable Neighbour Review each gave ten useful previews at 1.5% added root-mean-square (RMS) variability. When the reference missed an equal genuine component offset by 0.01 cycle, major projected losses fell from eleven to zero. At an exact match, both versions still proposed eleven harmful corrections. Two quarters of real pixel data favour a nearby source for the periodic light in KIC 4356766. These results support supervised assessment but do not establish safe automated subtraction.
 
